@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1
+
+- Fixed the mod refusing to load on Minecraft 26.4 (it only accepted 26.4.1). It now loads on 26.4 and 26.4.1 with Fabric and NeoForge.
+
 ## 2.0.0 (Minecraft 26.4, 26.4.1)
 
 First release of the 26.4 port of Leximon's Spelunker.
